@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 venv/
 .venv/
+.idea/
 
 # Ignorar archivos temporales o de OS
 .DS_Store
